@@ -142,4 +142,6 @@ These builtin apps can be found at: https://github.com/m5stack/M5Cardputer-UserD
   - [Demo site](https://m0rg0t.github.io/catputer/)
 - [Cardputer Code Space OS](https://github.com/XxYouDeaDPunKxX/Cardputer-CodeSpace-Os) - Cardputer ADV remote desktop client for a real desktop Linux environment hosted on GitHub Codespaces. Uses an external 2.8" touch TFT for the desktop and the built-in screen for controls. Work in progress.
 - [Cardputer ADV + WeAct USB Display](https://github.com/XxYouDeaDPunKxX/cardputer-adv-weact-usb-display) - Arduino library, demo and ready-to-flash firmware for controlling a WeAct FS V1 USB-C 0.96" display, including rotation, brightness control and motion-reactive RGB565 animations.
+- [PocketPedia](https://github.com/Reytian/pocketpedia) - Offline English Wikipedia for Cardputer ADV: all 7.25 million articles on a microSD card, with title search, short AI-written summaries, Today in history and Surprise me
+  - [Prebuilt database (10.8 GB)](https://huggingface.co/datasets/Reytian/pocketpedia-enwiki-20261101)
 
