@@ -144,4 +144,5 @@ These builtin apps can be found at: https://github.com/m5stack/M5Cardputer-UserD
 - [Cardputer ADV + WeAct USB Display](https://github.com/XxYouDeaDPunKxX/cardputer-adv-weact-usb-display) - Arduino library, demo and ready-to-flash firmware for controlling a WeAct FS V1 USB-C 0.96" display, including rotation, brightness control and motion-reactive RGB565 animations.
 - [PocketPedia](https://github.com/Reytian/pocketpedia) - Offline English Wikipedia for Cardputer ADV: all 7.25 million articles on a microSD card, with title search, short AI-written summaries, Today in history and Surprise me
   - [Prebuilt database (10.8 GB)](https://huggingface.co/datasets/Reytian/pocketpedia-enwiki-20261101)
+- [Yandex Music](https://github.com/octisfall/M5Cardputer-Yandex-Music) - Unofficial Yandex Music player for Cardputer with My Wave, favorites, search, album covers and offline playback from microSD
 
